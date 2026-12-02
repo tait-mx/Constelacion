@@ -9,7 +9,7 @@ const char* host     = "192.168.0.150";
 const uint16_t port  = 8080;
 
 // Configuración de Hardware ESP32-C3 SuperMini
-const int LED_PIN = 3; // Sink: LOW = ON, HIGH = OFF
+const int LED_PIN = 3; // Sink: HIGH = ON, LOW = OFF
 
 // Identificación fija de este cliente ante el maestro.
 // IMPORTANTE: cambiar este valor (0, 1, 2 o 3) en cada dispositivo antes
