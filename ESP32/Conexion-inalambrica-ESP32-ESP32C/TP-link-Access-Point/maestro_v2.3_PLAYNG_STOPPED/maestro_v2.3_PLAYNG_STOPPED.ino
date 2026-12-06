@@ -112,7 +112,7 @@ unsigned long volUltimoCambio = 0;
 #define VOL_DEBUG               // comment out once calibrated
 const float VOL_ADC_MIN = 60;  // raw value where the knob is fully at minimum
 const float VOL_ADC_MAX = 4060; // raw value where the knob is fully at maximum
-const float VOL_MOV_UMBRAL = 150;   // raw counts of movement that wake the VOLUME screen
+const float VOL_MOV_UMBRAL = 25;   // raw counts of movement that wake the VOLUME screen
 
 void actualizarVolumen() {
   static unsigned long ultimo = 0;
